@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.example.CoinHandlerTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2025-08-05T14:52:27" hostname="PC" time="0.016">
+  <properties/>
+  <testcase name="givenLargeAmount_whenCalculateChange_thenReturnMultipleCoins()" classname="org.example.CoinHandlerTest" time="0.01"/>
+  <testcase name="givenZeroChange_whenCalculateChange_thenReturnEmptyMap()" classname="org.example.CoinHandlerTest" time="0.001"/>
+  <testcase name="givenCoinHandler_whenGetSupportedCoins_thenReturnCorrectCoinMapInDescendingOrder()" classname="org.example.CoinHandlerTest" time="0.001"/>
+  <testcase name="givenChangeNeedingMultipleCoinTypes_whenCalculateChange_thenReturnOptimalCoins()" classname="org.example.CoinHandlerTest" time="0.001"/>
+  <testcase name="givenExactCoinValue_whenCalculateChange_thenReturnCorrespondingCoin()" classname="org.example.CoinHandlerTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
